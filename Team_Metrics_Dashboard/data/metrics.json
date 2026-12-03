@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T02:55:46Z",
+  "lastUpdated": "2026-12-03T04:10:18Z",
   "yesterdayDate": "2-Dec-26",
   "metrics": [
     {
@@ -75,15 +75,15 @@
     {
       "name": "Targets Achieved",
       "yesterday": "31",
-      "avg7d": "73.9",
-      "avg30d": "108.1",
+      "avg7d": "94",
+      "avg30d": "112.8",
       "mtdAvg": "24.5"
     },
     {
       "name": "% achieved targets for the day",
       "yesterday": "58.5%",
-      "avg7d": "38.9%",
-      "avg30d": "49.5%",
+      "avg7d": "40.8%",
+      "avg30d": "49.9%",
       "mtdAvg": "53.5%"
     },
     {
@@ -151,10 +151,10 @@
     },
     {
       "name": "Registrations",
-      "yesterday": "0",
+      "yesterday": "241",
       "avg7d": "191.9",
       "avg30d": "208.2",
-      "mtdAvg": "128"
+      "mtdAvg": "248.5"
     }
   ]
 }
