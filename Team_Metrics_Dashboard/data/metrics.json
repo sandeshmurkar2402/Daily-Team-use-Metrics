@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T00:32:37Z",
+  "lastUpdated": "2026-12-11T03:44:29Z",
   "yesterdayDate": "10-Dec-26",
   "metrics": [
     {
@@ -74,17 +74,17 @@
     },
     {
       "name": "Targets Achieved",
-      "yesterday": "0",
-      "avg7d": "0",
-      "avg30d": "0",
-      "mtdAvg": "0"
+      "yesterday": "39",
+      "avg7d": "233.3",
+      "avg30d": "150.3",
+      "mtdAvg": "172.1"
     },
     {
       "name": "% achieved targets for the day",
-      "yesterday": "0.0%",
-      "avg7d": "0.0%",
-      "avg30d": "0.0%",
-      "mtdAvg": "0.0%"
+      "yesterday": "42.9%",
+      "avg7d": "61.3%",
+      "avg30d": "55.8%",
+      "mtdAvg": "57.9%"
     },
     {
       "name": "One On One Targets for the day",
@@ -137,24 +137,24 @@
     },
     {
       "name": "Hindi Sessions for the Day",
-      "yesterday": "0",
-      "avg7d": "0",
-      "avg30d": "0",
-      "mtdAvg": "0"
+      "yesterday": "2",
+      "avg7d": "2.6",
+      "avg30d": "2.3",
+      "mtdAvg": "2.5"
     },
     {
       "name": "Hindi Session Registrations for the day",
-      "yesterday": "0",
-      "avg7d": "0",
-      "avg30d": "0",
-      "mtdAvg": "0"
+      "yesterday": "2",
+      "avg7d": "8",
+      "avg30d": "16.7",
+      "mtdAvg": "7.6"
     },
     {
       "name": "Registrations",
-      "yesterday": "0",
-      "avg7d": "324.1",
+      "yesterday": "197",
+      "avg7d": "324.3",
       "avg30d": "246.2",
-      "mtdAvg": "276.6"
+      "mtdAvg": "296.4"
     }
   ]
 }
