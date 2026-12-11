@@ -1,90 +1,90 @@
 {
-  "lastUpdated": "2026-12-11T03:44:29Z",
-  "yesterdayDate": "10-Dec-26",
+  "lastUpdated": "2026-12-11T19:58:45Z",
+  "yesterdayDate": "11-Dec-26",
   "metrics": [
     {
       "name": "Total PVs",
-      "yesterday": "16,569",
-      "avg7d": "19,590",
-      "avg30d": "19,186",
-      "mtdAvg": "19,328"
+      "yesterday": "1,228",
+      "avg7d": "19,018",
+      "avg30d": "19,111",
+      "mtdAvg": "17,683"
     },
     {
       "name": "Web PV",
-      "yesterday": "15,733",
-      "avg7d": "18,655",
-      "avg30d": "18,315",
-      "mtdAvg": "18,438"
+      "yesterday": "1,170",
+      "avg7d": "18,082",
+      "avg30d": "18,235",
+      "mtdAvg": "16,869"
     },
     {
       "name": "iOS app open",
-      "yesterday": "491",
-      "avg7d": "575",
-      "avg30d": "518.8",
-      "mtdAvg": "541.2"
+      "yesterday": "37",
+      "avg7d": "578.9",
+      "avg30d": "521.6",
+      "mtdAvg": "495.4"
     },
     {
       "name": "Android app open",
-      "yesterday": "530",
-      "avg7d": "620.1",
-      "avg30d": "573.1",
-      "mtdAvg": "590"
+      "yesterday": "33",
+      "avg7d": "612",
+      "avg30d": "575.7",
+      "mtdAvg": "539.4"
     },
     {
       "name": "Overall cr%",
-      "yesterday": "1.1%",
-      "avg7d": "1.6%",
+      "yesterday": "0.9%",
+      "avg7d": "1.5%",
       "avg30d": "1.2%",
-      "mtdAvg": "1.5%"
+      "mtdAvg": "1.4%"
     },
     {
       "name": "Web cr%",
       "yesterday": "0.9%",
-      "avg7d": "1.4%",
+      "avg7d": "1.3%",
       "avg30d": "1.1%",
       "mtdAvg": "1.3%"
     },
     {
       "name": "IOS app cr%",
-      "yesterday": "5.3%",
+      "yesterday": "0.0%",
       "avg7d": "5.3%",
       "avg30d": "4.8%",
-      "mtdAvg": "5.3%"
+      "mtdAvg": "4.8%"
     },
     {
       "name": "Android app cr%",
-      "yesterday": "5.1%",
-      "avg7d": "3.5%",
+      "yesterday": "0.0%",
+      "avg7d": "3.7%",
       "avg30d": "3.2%",
-      "mtdAvg": "3.5%"
+      "mtdAvg": "3.2%"
     },
     {
       "name": "# of Paid sessions",
-      "yesterday": "7",
-      "avg7d": "6.6",
-      "avg30d": "6.6",
-      "mtdAvg": "6.2"
+      "yesterday": "5",
+      "avg7d": "6.4",
+      "avg30d": "6.7",
+      "mtdAvg": "6.1"
     },
     {
       "name": "Sessions Targets",
-      "yesterday": "91",
-      "avg7d": "237.4",
-      "avg30d": "249.2",
-      "mtdAvg": "184.3"
+      "yesterday": "229",
+      "avg7d": "241.6",
+      "avg30d": "250.2",
+      "mtdAvg": "188.4"
     },
     {
       "name": "Targets Achieved",
-      "yesterday": "39",
-      "avg7d": "233.3",
-      "avg30d": "150.3",
-      "mtdAvg": "172.1"
+      "yesterday": "52",
+      "avg7d": "237.4",
+      "avg30d": "150.5",
+      "mtdAvg": "161.2"
     },
     {
       "name": "% achieved targets for the day",
-      "yesterday": "42.9%",
-      "avg7d": "61.3%",
-      "avg30d": "55.8%",
-      "mtdAvg": "57.9%"
+      "yesterday": "22.7%",
+      "avg7d": "65.1%",
+      "avg30d": "55.3%",
+      "mtdAvg": "54.7%"
     },
     {
       "name": "One On One Targets for the day",
@@ -95,10 +95,10 @@
     },
     {
       "name": "One On One achieved for the day",
-      "yesterday": "62",
-      "avg7d": "55.4",
-      "avg30d": "53.2",
-      "mtdAvg": "54.4"
+      "yesterday": "2",
+      "avg7d": "55.9",
+      "avg30d": "53.4",
+      "mtdAvg": "49.6"
     },
     {
       "name": "One On One Targets Achieved",
@@ -130,10 +130,10 @@
     },
     {
       "name": "App Revenue Share for the day",
-      "yesterday": "45.36%",
-      "avg7d": "23.0%",
-      "avg30d": "23.6%",
-      "mtdAvg": "24.2%"
+      "yesterday": "0.00%",
+      "avg7d": "26.6%",
+      "avg30d": "24.1%",
+      "mtdAvg": "22.0%"
     },
     {
       "name": "Hindi Sessions for the Day",
@@ -145,16 +145,16 @@
     {
       "name": "Hindi Session Registrations for the day",
       "yesterday": "2",
-      "avg7d": "8",
-      "avg30d": "16.7",
-      "mtdAvg": "7.6"
+      "avg7d": "7.8",
+      "avg30d": "16.6",
+      "mtdAvg": "7"
     },
     {
       "name": "Registrations",
-      "yesterday": "197",
-      "avg7d": "324.3",
-      "avg30d": "246.2",
-      "mtdAvg": "296.4"
+      "yesterday": "0",
+      "avg7d": "306.9",
+      "avg30d": "246.5",
+      "mtdAvg": "269.5"
     }
   ]
 }
