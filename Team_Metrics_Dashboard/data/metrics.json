@@ -1,34 +1,34 @@
 {
-  "lastUpdated": "2026-12-12T19:58:53Z",
+  "lastUpdated": "2026-12-12T23:18:10Z",
   "yesterdayDate": "12-Dec-26",
   "metrics": [
     {
       "name": "Total PVs",
-      "yesterday": "1,637",
-      "avg7d": "18,986",
-      "avg30d": "19,046",
-      "mtdAvg": "17,746"
+      "yesterday": "15,880",
+      "avg7d": "18,990",
+      "avg30d": "19,047",
+      "mtdAvg": "18,935"
     },
     {
       "name": "Web PV",
-      "yesterday": "1,573",
-      "avg7d": "18,055",
+      "yesterday": "15,003",
+      "avg7d": "18,054",
       "avg30d": "18,171",
-      "mtdAvg": "16,928"
+      "mtdAvg": "18,047"
     },
     {
       "name": "iOS app open",
-      "yesterday": "38",
-      "avg7d": "571.4",
-      "avg30d": "521.0",
-      "mtdAvg": "495.2"
+      "yesterday": "499",
+      "avg7d": "573.4",
+      "avg30d": "521.4",
+      "mtdAvg": "534.7"
     },
     {
       "name": "Android app open",
-      "yesterday": "35",
-      "avg7d": "615.9",
-      "avg30d": "576.4",
-      "mtdAvg": "542.7"
+      "yesterday": "538",
+      "avg7d": "619.6",
+      "avg30d": "577.3",
+      "mtdAvg": "586.8"
     },
     {
       "name": "Overall cr%",
@@ -39,24 +39,24 @@
     },
     {
       "name": "Web cr%",
-      "yesterday": "1.1%",
+      "yesterday": "0.9%",
       "avg7d": "1.3%",
       "avg30d": "1.1%",
       "mtdAvg": "1.2%"
     },
     {
       "name": "IOS app cr%",
-      "yesterday": "0.0%",
-      "avg7d": "5.0%",
+      "yesterday": "3.6%",
+      "avg7d": "4.9%",
       "avg30d": "4.8%",
-      "mtdAvg": "4.7%"
+      "mtdAvg": "5.0%"
     },
     {
       "name": "Android app cr%",
-      "yesterday": "2.9%",
+      "yesterday": "2.4%",
       "avg7d": "3.7%",
       "avg30d": "3.3%",
-      "mtdAvg": "3.4%"
+      "mtdAvg": "3.3%"
     },
     {
       "name": "# of Paid sessions",
@@ -95,10 +95,10 @@
     },
     {
       "name": "One On One achieved for the day",
-      "yesterday": "1",
+      "yesterday": "47",
       "avg7d": "56.1",
       "avg30d": "52.6",
-      "mtdAvg": "49"
+      "mtdAvg": "52.8"
     },
     {
       "name": "One On One Targets Achieved",
@@ -130,10 +130,10 @@
     },
     {
       "name": "App Revenue Share for the day",
-      "yesterday": "22.81%",
+      "yesterday": "30.31%",
       "avg7d": "26.5%",
       "avg30d": "24.1%",
-      "mtdAvg": "23.9%"
+      "mtdAvg": "24.6%"
     },
     {
       "name": "Hindi Sessions for the Day",
