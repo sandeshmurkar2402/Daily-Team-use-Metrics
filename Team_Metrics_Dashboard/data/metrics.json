@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T04:50:10Z",
+  "lastUpdated": "2026-12-16T14:45:03Z",
   "yesterdayDate": "15-Dec-26",
   "metrics": [
     {
@@ -151,10 +151,10 @@
     },
     {
       "name": "Registrations",
-      "yesterday": "0",
+      "yesterday": "277",
       "avg7d": "219.3",
       "avg30d": "247.2",
-      "mtdAvg": "255"
+      "mtdAvg": "273.5"
     }
   ]
 }
