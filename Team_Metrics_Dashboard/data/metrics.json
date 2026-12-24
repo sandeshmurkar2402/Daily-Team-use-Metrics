@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T11:51:33Z",
+  "lastUpdated": "2026-12-24T15:01:05Z",
   "yesterdayDate": "23-Dec-26",
   "metrics": [
     {
@@ -74,14 +74,14 @@
     },
     {
       "name": "Targets Achieved",
-      "yesterday": "676",
+      "yesterday": "677",
       "avg7d": "96.1",
       "avg30d": "156.3",
-      "mtdAvg": "163.3"
+      "mtdAvg": "163.4"
     },
     {
       "name": "% achieved targets for the day",
-      "yesterday": "104.8%",
+      "yesterday": "105.0%",
       "avg7d": "74.6%",
       "avg30d": "59.3%",
       "mtdAvg": "62.7%"
