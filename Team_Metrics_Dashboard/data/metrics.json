@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T11:22:39Z",
+  "lastUpdated": "2026-12-27T14:44:54Z",
   "yesterdayDate": "26-Dec-26",
   "metrics": [
     {
@@ -61,30 +61,30 @@
     {
       "name": "# of Paid sessions",
       "yesterday": "6",
-      "avg7d": "4.7",
-      "avg30d": "5.9",
-      "mtdAvg": "5.7"
+      "avg7d": "4.4",
+      "avg30d": "5.8",
+      "mtdAvg": "5.6"
     },
     {
       "name": "Sessions Targets",
       "yesterday": "191",
-      "avg7d": "165.1",
-      "avg30d": "215.1",
-      "mtdAvg": "187.8"
+      "avg7d": "162.3",
+      "avg30d": "214.4",
+      "mtdAvg": "187.0"
     },
     {
       "name": "Targets Achieved",
       "yesterday": "131",
-      "avg7d": "111.9",
-      "avg30d": "145.2",
-      "mtdAvg": "150.6"
+      "avg7d": "111.1",
+      "avg30d": "145.0",
+      "mtdAvg": "150.4"
     },
     {
       "name": "% achieved targets for the day",
       "yesterday": "68.6%",
-      "avg7d": "42.8%",
-      "avg30d": "57.1%",
-      "mtdAvg": "61.3%"
+      "avg7d": "45.1%",
+      "avg30d": "57.6%",
+      "mtdAvg": "61.9%"
     },
     {
       "name": "One On One Targets for the day",
